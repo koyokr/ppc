@@ -12,17 +12,17 @@ importers:
         specifier: ^0.2.17
         version: 0.2.17(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0)
       '@langchain/core':
-        specifier: ^0.2.14
-        version: 0.2.14(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
+        specifier: ^0.3.80
+        version: 0.3.80(openai@4.52.4)
       '@langchain/openai':
         specifier: ^0.2.1
-        version: 0.2.1(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))
+        version: 0.2.1
       langchain:
         specifier: ^0.2.8
         version: 0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0)
       langsmith:
         specifier: ^0.1.36
-        version: 0.1.36(@langchain/core@0.2.14(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4))(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
+        version: 0.1.36(@langchain/core@0.3.80(openai@4.52.4))(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.4.5
@@ -41,6 +41,9 @@ importers:
         version: 3.63.1(@cloudflare/workers-types@4.20240620.0)
 
 packages:
+
+  '@cfworker/json-schema@4.1.1':
+    resolution: {integrity: sha512-gAmrUZSGtKc3AiBL71iNWxDsyUC5uMaKKGdvzYsBoTW/xi42JQHl7eKV2OYzCUqvc+D2RCcf7EXY2iCyFIk6og==}
 
   '@cloudflare/kv-asset-handler@0.3.4':
     resolution: {integrity: sha512-YLPHc8yASwjNkmcDMQMY35yiWjoKAKnhUbPRszBRS0YgH+IXtsMp61j+yTcnCE3oO2DgP0U3iejLC8FTtKDC8Q==}
@@ -754,8 +757,12 @@ packages:
       youtubei.js:
         optional: true
 
-  '@langchain/core@0.2.14':
-    resolution: {integrity: sha512-e+dB2Sra+5sY4fPCXrZh4w1fLR68yfX2XSWS97DzHpeJRRnMGbOzjaaks6gy3wPyWhfS1WGLisJCMfCmFvH9fw==}
+  '@langchain/core@0.2.36':
+    resolution: {integrity: sha512-qHLvScqERDeH7y2cLuJaSAlMwg3f/3Oc9nayRSXRU2UuaK/SOhI42cxiPLj1FnuHJSmN0rBQFkrLx02gI4mcVg==}
+    engines: {node: '>=18'}
+
+  '@langchain/core@0.3.80':
+    resolution: {integrity: sha512-vcJDV2vk1AlCwSh3aBm/urQ1ZrlXFFBocv11bz/NBUfLWD5/UDNMzwPdaAd2dKvNmTWa9FM2lirLU3+JCf4cRA==}
     engines: {node: '>=18'}
 
   '@langchain/openai@0.0.34':
@@ -875,6 +882,9 @@ packages:
   '@types/retry@0.12.0':
     resolution: {integrity: sha512-wWKOClTTiizcZhXnPY4wikVAwmdYHp8q6DmC+EJUzAMsycb7HB32Kh9RN4+0gExjmPmZSAQjgURXIGATPegAvA==}
 
+  '@types/uuid@10.0.0':
+    resolution: {integrity: sha512-7gqG38EyHgyP1S+7+xomFtL+ZNHcKv6DwNaCZmJmo1vgMugyF3TCnXVg4t1uk89mLNwnLtnY3TpOpCOyp1/xHQ==}
+
   '@types/uuid@9.0.8':
     resolution: {integrity: sha512-jg+97EGIcY9AGHJJRaaPVgetKDsrTgbRjQ5Msgjh/DQKEFl0DtyRr/VCOyD1T2R1MNeWPK/u7JoGhlDZnKBAfA==}
 
@@ -909,6 +919,10 @@ packages:
   agentkeepalive@4.5.0:
     resolution: {integrity: sha512-5GG/5IbQQpC9FpkRGsSvZI5QYeSCzlJHdpBQntCsuTOxhKD8lqKhrleg2Yi7yvMIf82Ycmmqln9U8V9qwEiJew==}
     engines: {node: '>= 8.0.0'}
+
+  ansi-styles@4.3.0:
+    resolution: {integrity: sha512-zbB9rCJAT1rbjiVDb2hqKFHNYLxgtk8NURxZ3IZwD3F6NtxbXZQCnnSi1Lkx+IDohdPlFp222wVALIheZJQSEg==}
+    engines: {node: '>=8'}
 
   ansi-styles@5.2.0:
     resolution: {integrity: sha512-Cxwpt2SfTzTtXcfOlzGEee8O+c+MmUgGrNiBcXnuWxuFJHe6a5Hz7qwhwe5OgaSYI0IJvkLqWX1ASG+cJOkEiA==}
@@ -968,6 +982,10 @@ packages:
     resolution: {integrity: sha512-13sOfMv2+DWduEU+/xbun3LScLoqN17nBeTLUsmDfKdoiC1fr0n9PU4guu4AhRcOVFk/sW8LyZWHuhWtQZiF+g==}
     engines: {node: '>=4'}
 
+  chalk@4.1.2:
+    resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
+    engines: {node: '>=10'}
+
   check-error@1.0.3:
     resolution: {integrity: sha512-iKEoDYaRmd1mxM90a2OEfWhjsjPpYPuQ+lMYsoxB126+t8fw7ySEO48nmDg5COTjxDI65/Y2OWpeEHk3ZOe8zg==}
 
@@ -985,6 +1003,13 @@ packages:
   cjs-module-lexer@1.3.1:
     resolution: {integrity: sha512-a3KdPAANPbNE4ZUv9h6LckSl9zLsYOP4MBmhIPkRaeyybt+r4UghLvq+xw/YwUcC1gqylCkL4rdVs3Lwupjm4Q==}
 
+  color-convert@2.0.1:
+    resolution: {integrity: sha512-RRECPsj7iu/xb5oKYcsFHSppFNnsj/52OVTRKb4zP5onXwVF3zVmmToNcOfGC+CRDpfK/U584fMg38ZHCaElKQ==}
+    engines: {node: '>=7.0.0'}
+
+  color-name@1.1.4:
+    resolution: {integrity: sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==}
+
   combined-stream@1.0.8:
     resolution: {integrity: sha512-FQN4MRfuJeHf7cBbBMJFXhKSDq+2kAArBlmRBvcvFE5BB1HZKXtSFASDhdlz9zOYwxh8lDdnvmMOe/+5cdoEdg==}
     engines: {node: '>= 0.8'}
@@ -996,9 +1021,12 @@ packages:
   confbox@0.1.7:
     resolution: {integrity: sha512-uJcB/FKZtBMCJpK8MQji6bJHgu1tixKPxRLeGkNzBoOZzpnZUJm0jm2/sBDWcuBx1dYgxV4JU+g5hmNxCyAmdA==}
 
-  consola@3.2.3:
-    resolution: {integrity: sha512-I5qxpzLv+sJhTVEoLYNcTW+bThDCPsit0vLNKShZx6rLtpilNpmmeTPaeqJb9ZE9dV3DGaeby6Vuhrw38WjeyQ==}
+  consola@3.4.2:
+    resolution: {integrity: sha512-5IKcdX0nnYavi6G7TtOhwkYzyjfJlatbjMjuLSfE2kYT5pMDOilZ4OvMhi637CcDICTmz3wARPoyhqyX1Y+XvA==}
     engines: {node: ^14.18.0 || >=16.10.0}
+
+  console-table-printer@2.15.0:
+    resolution: {integrity: sha512-SrhBq4hYVjLCkBVOWaTzceJalvn5K1Zq5aQA6wXC/cYjI3frKWNPEMK3sZsJfNNQApvCQmgBcc13ZKmFj8qExw==}
 
   cookie@0.5.0:
     resolution: {integrity: sha512-YZ3GUyn/o8gfKJlnlX7g7xq4gyO6OSuhGPKaaGssGB2qgDUS0gPgtTvoyZLTt9Ab6dC4hfc9dV5arkvc/OCmrw==}
@@ -1008,11 +1036,11 @@ packages:
     resolution: {integrity: sha512-iRDPJKUPVEND7dHPO8rkbOnPpyDygcDFtWjpeWNCgy8WP2rXcxXL8TskReQl6OrB2G7+UJrags1q15Fudc7G6w==}
     engines: {node: '>= 8'}
 
-  css-select@5.1.0:
-    resolution: {integrity: sha512-nwoRF1rvRRnnCqqY7updORDsuqKzqYJ28+oSMaJMMgOauh3fvwHqMS7EZpIPqK8GL+g9mKxF1vP/ZjSeNjEVHg==}
+  css-select@5.2.2:
+    resolution: {integrity: sha512-TizTzUddG/xYLA3NXodFM0fSbNizXjOKhqiQQwvhlspadZokn1KDy0NZFS0wuEubIYAV5/c1/lAr0TaaFXEXzw==}
 
-  css-what@6.1.0:
-    resolution: {integrity: sha512-HTUrgRJ7r4dsZKU6GjmpfRK1O76h97Z8MfS1G0FozR+oF2kG6Vfe8JE6zwrkbxigziPHinCJ+gCPjA9EaBDtRw==}
+  css-what@6.2.2:
+    resolution: {integrity: sha512-u/O3vwbptzhMs3L1fQE82ZSLHQQfto5gyZzwteVIEyeaY5Fc7R4dapF/BvRoSYFeqfBk4m0V1Vafq5Pjv25wvA==}
     engines: {node: '>= 6'}
 
   data-uri-to-buffer@2.0.2:
@@ -1062,11 +1090,15 @@ packages:
     resolution: {integrity: sha512-cgwlv/1iFQiFnU96XXgROh8xTeetsnJiDsTc7TYCLFd9+/WNkIqPTxiM/8pSd8VIrhXGTf1Ny1q1hquVqDJB5w==}
     engines: {node: '>= 4'}
 
-  domutils@3.1.0:
-    resolution: {integrity: sha512-H78uMmQtI2AhgDJjWeQmHwJJ2bLPD3GMmO7Zja/ZZh84wkm+4ut+IUnUdRa8uCGX88DiVx1j6FRe1XfxEgjEZA==}
+  domutils@3.2.2:
+    resolution: {integrity: sha512-6kZKyUajlDuqlHKVX1w7gyslj9MPIXzIFiz/rGu35uC1wMi+kMhQwGhl4lt9unC9Vb9INnY9Z3/ZA3+FhASLaw==}
 
   entities@4.5.0:
     resolution: {integrity: sha512-V0hjH4dGPh9Ao5p0MoRY6BVqtwCjhz6vI5LT8AJ55H+4g9/4vbHx1I54fS0XuclLhDHArPQCiMjDxjaL8fPxhw==}
+    engines: {node: '>=0.12'}
+
+  entities@6.0.1:
+    resolution: {integrity: sha512-aN97NXWF6AWBTahfVOIrB/NShkzi5H7F9r1s9mD3cDj4Ko5f2qhhVoYMibXF7GlLveb/D2ioWay8lxI97Ven3g==}
     engines: {node: '>=0.12'}
 
   esbuild@0.17.19:
@@ -1151,6 +1183,10 @@ packages:
   glob-to-regexp@0.4.1:
     resolution: {integrity: sha512-lkX1HJXwyMcprw/5YUZc2s7DrpAiHB21/V+E1rHUrVNokkvB6bqMzT0VfV6/86ZNabt1k14YOIaT7nDvOX3Iiw==}
 
+  has-flag@4.0.0:
+    resolution: {integrity: sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==}
+    engines: {node: '>=8'}
+
   hasown@2.0.2:
     resolution: {integrity: sha512-0hJU9SCPvmMzIBdZFqNPXWa6dqh7WdH0cII9y+CyS8rG3nL48Bclra9HmKhVVUHyPWNH5Y7xDwAB7bfgSjkUMQ==}
     engines: {node: '>= 0.4'}
@@ -1197,6 +1233,9 @@ packages:
 
   js-tiktoken@1.0.12:
     resolution: {integrity: sha512-L7wURW1fH9Qaext0VzaUDpFGVQgjkdE3Dgsy9/+yXyGEpBKnylTd0mU0bfbNkKDlXRb6TEsZkwuflu1B8uQbJQ==}
+
+  js-tiktoken@1.0.21:
+    resolution: {integrity: sha512-biOj/6M5qdgx5TKjDnFT1ymSpM5tbd3ylwDtrQvFQSu0Z7bBYko2dF+W/aUkXUPuk6IVpRxk/3Q2sHOzGlS36g==}
 
   js-tokens@9.0.0:
     resolution: {integrity: sha512-WriZw1luRMlmV3LGJaR6QOJjWwgLUTf89OwT2lUOyjX2dJGBwgmIkbcz+7WFZjrZM635JOIR517++e/67CP9dQ==}
@@ -1538,6 +1577,31 @@ packages:
       openai:
         optional: true
 
+  langsmith@0.1.68:
+    resolution: {integrity: sha512-otmiysWtVAqzMx3CJ4PrtUBhWRG5Co8Z4o7hSZENPjlit9/j3/vm3TSvbaxpDYakZxtMjhkcJTqrdYFipISEiQ==}
+    peerDependencies:
+      openai: '*'
+    peerDependenciesMeta:
+      openai:
+        optional: true
+
+  langsmith@0.3.87:
+    resolution: {integrity: sha512-XXR1+9INH8YX96FKWc5tie0QixWz6tOqAsAKfcJyPkE0xPep+NDz0IQLR32q4bn10QK3LqD2HN6T3n6z1YLW7Q==}
+    peerDependencies:
+      '@opentelemetry/api': '*'
+      '@opentelemetry/exporter-trace-otlp-proto': '*'
+      '@opentelemetry/sdk-trace-base': '*'
+      openai: '*'
+    peerDependenciesMeta:
+      '@opentelemetry/api':
+        optional: true
+      '@opentelemetry/exporter-trace-otlp-proto':
+        optional: true
+      '@opentelemetry/sdk-trace-base':
+        optional: true
+      openai:
+        optional: true
+
   local-pkg@0.5.0:
     resolution: {integrity: sha512-ok6z3qlYyCDS4ZEU27HaU6x/xZa9Whf8jD4ptH5UZTQYZVYeb9bnZ3ojVhiJNLiXK1Hfc0GNbLXcmZ5plLDDBg==}
     engines: {node: '>=14'}
@@ -1609,9 +1673,10 @@ packages:
   node-domexception@1.0.0:
     resolution: {integrity: sha512-/jKZoMpw0F8GRwl4/eLROPA3cfcXtLApP0QzLmUT/HuPCZWyB7IY9ZrMeKw2O/nFIqPQB3PVM9aYm0F312AXDQ==}
     engines: {node: '>=10.5.0'}
+    deprecated: Use your platform's native DOMException instead
 
-  node-fetch-native@1.6.4:
-    resolution: {integrity: sha512-IhOigYzAKHd244OC0JIMIUrjzctirCmPkaIfhDeGcEETWof5zKYUW7e7MYvChGWh/4CJeXEgsRyGzuF334rOOQ==}
+  node-fetch-native@1.6.7:
+    resolution: {integrity: sha512-g9yhqoedzIUm0nTnTqAQvueMPVOuIY16bqgAJJC8XOOubYFNwz6IER9qs0Gq2Xd0+CecCKFjtdDTMA4u4xG06Q==}
 
   node-fetch@2.7.0:
     resolution: {integrity: sha512-c4FRfUm/dbcWZ7U+1Wq0AwCyFL+3nt2bEw05wfxSz+DWpWsitgmSgYmy2dQdWyKC1694ELPqMs/YzUSNozLt8A==}
@@ -1672,11 +1737,11 @@ packages:
     resolution: {integrity: sha512-rhIwUycgwwKcP9yTOOFK/AKsAopjjCakVqLHePO3CC6Mir1Z99xT+R63jZxAT5lFZLa2inS5h+ZS2GvR99/FBg==}
     engines: {node: '>=8'}
 
-  parse5-htmlparser2-tree-adapter@7.0.0:
-    resolution: {integrity: sha512-B77tOZrqqfUfnVcOrUvfdLbz4pu4RopLD/4vmu3HUPswwTA8OH0EMW9BlWR2B0RCoiZRAHEUu7IxeP1Pd1UU+g==}
+  parse5-htmlparser2-tree-adapter@7.1.0:
+    resolution: {integrity: sha512-ruw5xyKs6lrpo9x9rCZqZZnIUntICjQAd0Wsmp396Ul9lN/h+ifgVV1x1gZHi8euej6wTfpqX8j+BFQxF0NS/g==}
 
-  parse5@7.1.2:
-    resolution: {integrity: sha512-Czj1WaSVpaoj0wbhMzLmWD69anp2WH7FXMB9n1Sy8/ZFF9jolSQVMu1Ij5WIyGmcBmhk7EOndpO4mIpihVqAXw==}
+  parse5@7.3.0:
+    resolution: {integrity: sha512-IInvU7fabl34qmi9gY8XOVxhYyMyuH2xUNpb2q8/Y+7552KlejkRvqvD19nMoUW/uQGGbqNpA6Tufu5FL5BZgw==}
 
   path-key@3.1.1:
     resolution: {integrity: sha512-ojmeN0qd+y0jszEtoY48r0Peq5dwMEkIlCOu6Q5f41lfkswXuKtYrhgoTpLnyIcHm24Uhqx+5Tqm2InSwLhE6Q==}
@@ -1762,6 +1827,11 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
+  semver@7.7.3:
+    resolution: {integrity: sha512-SdsKMrI9TdgjdweUSR9MweHA4EJ8YxHn8DFaDisvhVlUOe4BF1tLD7GAj0lIqWVl+dPb/rExr0Btby5loQm20Q==}
+    engines: {node: '>=10'}
+    hasBin: true
+
   shebang-command@2.0.0:
     resolution: {integrity: sha512-kHxr2zZpYtdmrN1qDjrrX/Z1rR1kG8Dx+gkpK1G4eXmvXswmcE1hTWBWYUzlraYw1/yZp6YuDY77YtvbN0dmDA==}
     engines: {node: '>=8'}
@@ -1776,6 +1846,9 @@ packages:
   signal-exit@4.1.0:
     resolution: {integrity: sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==}
     engines: {node: '>=14'}
+
+  simple-wcswidth@1.1.2:
+    resolution: {integrity: sha512-j7piyCjAeTDSjzTSQ7DokZtMNwNlEAyxqSZeCS+CXH7fJ4jx3FuJ/mTW3mE+6JLs4VJBbcll0Kjn+KXI5t21Iw==}
 
   source-map-js@1.2.0:
     resolution: {integrity: sha512-itJW8lvSA0TXEphiRoawsCksnlf8SyvmFzIhltqAHluXd88pkCd+cXJVHTDwdCr0IzwptSm035IHQktUu1QUMg==}
@@ -1808,6 +1881,10 @@ packages:
 
   strip-literal@2.1.0:
     resolution: {integrity: sha512-Op+UycaUt/8FbN/Z2TWPBLge3jWrP3xj10f3fnYxf052bKuS3EKs1ZQcVGjnEMdsNVAM+plXRdmjrZ/KgG3Skw==}
+
+  supports-color@7.2.0:
+    resolution: {integrity: sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw==}
+    engines: {node: '>=8'}
 
   supports-preserve-symlinks-flag@1.0.0:
     resolution: {integrity: sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==}
@@ -1845,6 +1922,9 @@ packages:
 
   ufo@1.5.3:
     resolution: {integrity: sha512-Y7HYmWaFwPUmkoQCUIAYpKqkOf+SbVj/2fJJZ4RJMCfZp0rTGwRbzQD+HghfnhKOjL9E01okqz+ncJskGYfBNw==}
+
+  ufo@1.6.1:
+    resolution: {integrity: sha512-9a4/uxlTWJ4+a5i0ooc1rU7C7YOw3wT+UGqdeNNHWnOF9qcMBgLRS+4IYUqbczewFx4mLEig6gawh7X6mFlEkA==}
 
   undici-types@5.26.5:
     resolution: {integrity: sha512-JlCMO+ehdEIKqlFxk6IfVoAUVmgz7cU7zD/h9XZ0qzeosSHmUJVOzSQvvYSYWXkFXC+IfLKSIffhv0sVZup6pA==}
@@ -1993,10 +2073,20 @@ packages:
     peerDependencies:
       zod: ^3.23.3
 
+  zod-to-json-schema@3.25.0:
+    resolution: {integrity: sha512-HvWtU2UG41LALjajJrML6uQejQhNJx+JBO9IflpSja4R03iNWfKXrj6W2h7ljuLyc1nKS+9yDyL/9tD1U/yBnQ==}
+    peerDependencies:
+      zod: ^3.25 || ^4
+
   zod@3.23.8:
     resolution: {integrity: sha512-XBx9AXhXktjUqnepgTiE5flcKIYWi/rme0Eaj+5Y0lftuGBq+jyRu/md4WnuxqgP1ubdpNCsYEYPxrzVHD8d6g==}
 
+  zod@3.25.76:
+    resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
+
 snapshots:
+
+  '@cfworker/json-schema@4.1.1': {}
 
   '@cloudflare/kv-asset-handler@0.3.4':
     dependencies:
@@ -2204,14 +2294,14 @@ snapshots:
 
   '@langchain/community@0.2.17(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0)':
     dependencies:
-      '@langchain/core': 0.2.14(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
-      '@langchain/openai': 0.1.3(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))
+      '@langchain/core': 0.2.36(openai@4.52.4)
+      '@langchain/openai': 0.1.3
       binary-extensions: 2.3.0
       expr-eval: 2.0.2
       flat: 5.0.2
       js-yaml: 4.1.0
       langchain: 0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0)
-      langsmith: 0.1.36(@langchain/core@0.2.14(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4))(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
+      langsmith: 0.1.36(@langchain/core@0.2.36(openai@4.52.4))(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
       uuid: 9.0.1
       zod: 3.23.8
       zod-to-json-schema: 3.23.1(zod@3.23.8)
@@ -2228,14 +2318,13 @@ snapshots:
       - peggy
       - pyodide
 
-  '@langchain/core@0.2.14(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)':
+  '@langchain/core@0.2.36(openai@4.52.4)':
     dependencies:
       ansi-styles: 5.2.0
       camelcase: 6.3.0
       decamelize: 1.2.0
-      js-tiktoken: 1.0.12
-      langsmith: 0.1.36(@langchain/core@0.2.14(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4))(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
-      ml-distance: 4.0.1
+      js-tiktoken: 1.0.21
+      langsmith: 0.1.68(openai@4.52.4)
       mustache: 4.2.0
       p-queue: 6.6.2
       p-retry: 4.6.2
@@ -2243,74 +2332,63 @@ snapshots:
       zod: 3.23.8
       zod-to-json-schema: 3.23.1(zod@3.23.8)
     transitivePeerDependencies:
-      - langchain
       - openai
 
-  '@langchain/core@0.2.14(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)':
+  '@langchain/core@0.3.80(openai@4.52.4)':
     dependencies:
+      '@cfworker/json-schema': 4.1.1
       ansi-styles: 5.2.0
       camelcase: 6.3.0
       decamelize: 1.2.0
-      js-tiktoken: 1.0.12
-      langsmith: 0.1.36(@langchain/core@0.2.14(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4))(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
-      ml-distance: 4.0.1
+      js-tiktoken: 1.0.21
+      langsmith: 0.3.87(openai@4.52.4)
       mustache: 4.2.0
       p-queue: 6.6.2
       p-retry: 4.6.2
       uuid: 10.0.0
-      zod: 3.23.8
-      zod-to-json-schema: 3.23.1(zod@3.23.8)
+      zod: 3.25.76
+      zod-to-json-schema: 3.25.0(zod@3.25.76)
     transitivePeerDependencies:
-      - langchain
+      - '@opentelemetry/api'
+      - '@opentelemetry/exporter-trace-otlp-proto'
+      - '@opentelemetry/sdk-trace-base'
       - openai
 
-  '@langchain/openai@0.0.34(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))':
+  '@langchain/openai@0.0.34':
     dependencies:
-      '@langchain/core': 0.2.14(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
+      '@langchain/core': 0.2.36(openai@4.52.4)
+      js-tiktoken: 1.0.21
+      openai: 4.52.4
+      zod: 3.25.76
+      zod-to-json-schema: 3.25.0(zod@3.25.76)
+    transitivePeerDependencies:
+      - encoding
+
+  '@langchain/openai@0.1.3':
+    dependencies:
+      '@langchain/core': 0.2.36(openai@4.52.4)
+      js-tiktoken: 1.0.21
+      openai: 4.52.4
+      zod: 3.23.8
+      zod-to-json-schema: 3.23.1(zod@3.23.8)
+    transitivePeerDependencies:
+      - encoding
+
+  '@langchain/openai@0.2.1':
+    dependencies:
+      '@langchain/core': 0.2.36(openai@4.52.4)
       js-tiktoken: 1.0.12
       openai: 4.52.4
       zod: 3.23.8
       zod-to-json-schema: 3.23.1(zod@3.23.8)
     transitivePeerDependencies:
       - encoding
-      - langchain
 
-  '@langchain/openai@0.1.3(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))':
+  '@langchain/textsplitters@0.0.3(openai@4.52.4)':
     dependencies:
-      '@langchain/core': 0.2.14(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
-      js-tiktoken: 1.0.12
-      openai: 4.52.4
-      zod: 3.23.8
-      zod-to-json-schema: 3.23.1(zod@3.23.8)
+      '@langchain/core': 0.2.36(openai@4.52.4)
+      js-tiktoken: 1.0.21
     transitivePeerDependencies:
-      - encoding
-      - langchain
-
-  '@langchain/openai@0.2.1(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))':
-    dependencies:
-      '@langchain/core': 0.2.14(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
-      js-tiktoken: 1.0.12
-      openai: 4.52.4
-      zod: 3.23.8
-      zod-to-json-schema: 3.23.1(zod@3.23.8)
-    transitivePeerDependencies:
-      - encoding
-      - langchain
-
-  '@langchain/textsplitters@0.0.3(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)':
-    dependencies:
-      '@langchain/core': 0.2.14(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
-      js-tiktoken: 1.0.12
-    transitivePeerDependencies:
-      - langchain
-      - openai
-
-  '@langchain/textsplitters@0.0.3(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)':
-    dependencies:
-      '@langchain/core': 0.2.14(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
-      js-tiktoken: 1.0.12
-    transitivePeerDependencies:
-      - langchain
       - openai
 
   '@rollup/rollup-android-arm-eabi@4.18.1':
@@ -2384,6 +2462,8 @@ snapshots:
 
   '@types/retry@0.12.0': {}
 
+  '@types/uuid@10.0.0': {}
+
   '@types/uuid@9.0.8': {}
 
   '@vitest/expect@1.5.0':
@@ -2428,6 +2508,10 @@ snapshots:
   agentkeepalive@4.5.0:
     dependencies:
       humanize-ms: 1.2.1
+
+  ansi-styles@4.3.0:
+    dependencies:
+      color-convert: 2.0.1
 
   ansi-styles@5.2.0: {}
 
@@ -2484,6 +2568,11 @@ snapshots:
       pathval: 1.1.1
       type-detect: 4.0.8
 
+  chalk@4.1.2:
+    dependencies:
+      ansi-styles: 4.3.0
+      supports-color: 7.2.0
+
   check-error@1.0.3:
     dependencies:
       get-func-name: 2.0.2
@@ -2491,11 +2580,11 @@ snapshots:
   cheerio-select@2.1.0:
     dependencies:
       boolbase: 1.0.0
-      css-select: 5.1.0
-      css-what: 6.1.0
+      css-select: 5.2.2
+      css-what: 6.2.2
       domelementtype: 2.3.0
       domhandler: 5.0.3
-      domutils: 3.1.0
+      domutils: 3.2.2
     optional: true
 
   cheerio@1.0.0-rc.12:
@@ -2503,10 +2592,10 @@ snapshots:
       cheerio-select: 2.1.0
       dom-serializer: 2.0.0
       domhandler: 5.0.3
-      domutils: 3.1.0
+      domutils: 3.2.2
       htmlparser2: 8.0.2
-      parse5: 7.1.2
-      parse5-htmlparser2-tree-adapter: 7.0.0
+      parse5: 7.3.0
+      parse5-htmlparser2-tree-adapter: 7.1.0
     optional: true
 
   chokidar@3.6.0:
@@ -2523,6 +2612,12 @@ snapshots:
 
   cjs-module-lexer@1.3.1: {}
 
+  color-convert@2.0.1:
+    dependencies:
+      color-name: 1.1.4
+
+  color-name@1.1.4: {}
+
   combined-stream@1.0.8:
     dependencies:
       delayed-stream: 1.0.0
@@ -2531,7 +2626,11 @@ snapshots:
 
   confbox@0.1.7: {}
 
-  consola@3.2.3: {}
+  consola@3.4.2: {}
+
+  console-table-printer@2.15.0:
+    dependencies:
+      simple-wcswidth: 1.1.2
 
   cookie@0.5.0: {}
 
@@ -2541,16 +2640,16 @@ snapshots:
       shebang-command: 2.0.0
       which: 2.0.2
 
-  css-select@5.1.0:
+  css-select@5.2.2:
     dependencies:
       boolbase: 1.0.0
-      css-what: 6.1.0
+      css-what: 6.2.2
       domhandler: 5.0.3
-      domutils: 3.1.0
+      domutils: 3.2.2
       nth-check: 2.1.1
     optional: true
 
-  css-what@6.1.0:
+  css-what@6.2.2:
     optional: true
 
   data-uri-to-buffer@2.0.2: {}
@@ -2590,7 +2689,7 @@ snapshots:
       domelementtype: 2.3.0
     optional: true
 
-  domutils@3.1.0:
+  domutils@3.2.2:
     dependencies:
       dom-serializer: 2.0.0
       domelementtype: 2.3.0
@@ -2598,6 +2697,9 @@ snapshots:
     optional: true
 
   entities@4.5.0:
+    optional: true
+
+  entities@6.0.1:
     optional: true
 
   esbuild@0.17.19:
@@ -2718,6 +2820,8 @@ snapshots:
 
   glob-to-regexp@0.4.1: {}
 
+  has-flag@4.0.0: {}
+
   hasown@2.0.2:
     dependencies:
       function-bind: 1.1.2
@@ -2726,7 +2830,7 @@ snapshots:
     dependencies:
       domelementtype: 2.3.0
       domhandler: 5.0.3
-      domutils: 3.1.0
+      domutils: 3.2.2
       entities: 4.5.0
     optional: true
 
@@ -2762,6 +2866,10 @@ snapshots:
     dependencies:
       base64-js: 1.5.1
 
+  js-tiktoken@1.0.21:
+    dependencies:
+      base64-js: 1.5.1
+
   js-tokens@9.0.0: {}
 
   js-yaml@4.1.0:
@@ -2772,15 +2880,15 @@ snapshots:
 
   langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0):
     dependencies:
-      '@langchain/core': 0.2.14(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
-      '@langchain/openai': 0.0.34(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))
-      '@langchain/textsplitters': 0.0.3(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
+      '@langchain/core': 0.2.36(openai@4.52.4)
+      '@langchain/openai': 0.0.34
+      '@langchain/textsplitters': 0.0.3(openai@4.52.4)
       binary-extensions: 2.3.0
-      js-tiktoken: 1.0.12
+      js-tiktoken: 1.0.21
       js-yaml: 4.1.0
       jsonpointer: 5.0.1
       langchainhub: 0.0.11
-      langsmith: 0.1.36(@langchain/core@0.2.14(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4))(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
+      langsmith: 0.1.36(@langchain/core@0.2.36(openai@4.52.4))(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
       ml-distance: 4.0.1
       openapi-types: 12.1.3
       p-retry: 4.6.2
@@ -2797,15 +2905,15 @@ snapshots:
 
   langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0):
     dependencies:
-      '@langchain/core': 0.2.14(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
-      '@langchain/openai': 0.2.1(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))
-      '@langchain/textsplitters': 0.0.3(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
+      '@langchain/core': 0.2.36(openai@4.52.4)
+      '@langchain/openai': 0.2.1
+      '@langchain/textsplitters': 0.0.3(openai@4.52.4)
       binary-extensions: 2.3.0
       js-tiktoken: 1.0.12
       js-yaml: 4.1.0
       jsonpointer: 5.0.1
       langchainhub: 0.0.11
-      langsmith: 0.1.36(@langchain/core@0.2.14(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4))(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
+      langsmith: 0.1.36(@langchain/core@0.2.36(openai@4.52.4))(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
       ml-distance: 4.0.1
       openapi-types: 12.1.3
       p-retry: 4.6.2
@@ -2822,7 +2930,7 @@ snapshots:
 
   langchainhub@0.0.11: {}
 
-  langsmith@0.1.36(@langchain/core@0.2.14(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4))(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4):
+  langsmith@0.1.36(@langchain/core@0.2.36(openai@4.52.4))(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4):
     dependencies:
       '@types/uuid': 9.0.8
       commander: 10.0.1
@@ -2830,11 +2938,11 @@ snapshots:
       p-retry: 4.6.2
       uuid: 9.0.1
     optionalDependencies:
-      '@langchain/core': 0.2.14(langchain@0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
+      '@langchain/core': 0.2.36(openai@4.52.4)
       langchain: 0.2.3(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0)
       openai: 4.52.4
 
-  langsmith@0.1.36(@langchain/core@0.2.14(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4))(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4):
+  langsmith@0.1.36(@langchain/core@0.2.36(openai@4.52.4))(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4):
     dependencies:
       '@types/uuid': 9.0.8
       commander: 10.0.1
@@ -2842,8 +2950,42 @@ snapshots:
       p-retry: 4.6.2
       uuid: 9.0.1
     optionalDependencies:
-      '@langchain/core': 0.2.14(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4)
+      '@langchain/core': 0.2.36(openai@4.52.4)
       langchain: 0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0)
+      openai: 4.52.4
+
+  langsmith@0.1.36(@langchain/core@0.3.80(openai@4.52.4))(langchain@0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0))(openai@4.52.4):
+    dependencies:
+      '@types/uuid': 9.0.8
+      commander: 10.0.1
+      p-queue: 6.6.2
+      p-retry: 4.6.2
+      uuid: 9.0.1
+    optionalDependencies:
+      '@langchain/core': 0.3.80(openai@4.52.4)
+      langchain: 0.2.8(cheerio@1.0.0-rc.12)(openai@4.52.4)(ws@8.18.0)
+      openai: 4.52.4
+
+  langsmith@0.1.68(openai@4.52.4):
+    dependencies:
+      '@types/uuid': 10.0.0
+      commander: 10.0.1
+      p-queue: 6.6.2
+      p-retry: 4.6.2
+      semver: 7.7.3
+      uuid: 10.0.0
+    optionalDependencies:
+      openai: 4.52.4
+
+  langsmith@0.3.87(openai@4.52.4):
+    dependencies:
+      '@types/uuid': 10.0.0
+      chalk: 4.1.2
+      console-table-printer: 2.15.0
+      p-queue: 6.6.2
+      semver: 7.7.3
+      uuid: 10.0.0
+    optionalDependencies:
       openai: 4.52.4
 
   local-pkg@0.5.0:
@@ -2888,7 +3030,7 @@ snapshots:
       workerd: 1.20240701.0
       ws: 8.18.0
       youch: 3.3.3
-      zod: 3.23.8
+      zod: 3.25.76
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -2930,7 +3072,7 @@ snapshots:
 
   node-domexception@1.0.0: {}
 
-  node-fetch-native@1.6.4: {}
+  node-fetch-native@1.6.7: {}
 
   node-fetch@2.7.0:
     dependencies:
@@ -2990,15 +3132,15 @@ snapshots:
     dependencies:
       p-finally: 1.0.0
 
-  parse5-htmlparser2-tree-adapter@7.0.0:
+  parse5-htmlparser2-tree-adapter@7.1.0:
     dependencies:
       domhandler: 5.0.3
-      parse5: 7.1.2
+      parse5: 7.3.0
     optional: true
 
-  parse5@7.1.2:
+  parse5@7.3.0:
     dependencies:
-      entities: 4.5.0
+      entities: 6.0.1
     optional: true
 
   path-key@3.1.1: {}
@@ -3096,6 +3238,8 @@ snapshots:
 
   semver@7.6.2: {}
 
+  semver@7.7.3: {}
+
   shebang-command@2.0.0:
     dependencies:
       shebang-regex: 3.0.0
@@ -3105,6 +3249,8 @@ snapshots:
   siginfo@2.0.0: {}
 
   signal-exit@4.1.0: {}
+
+  simple-wcswidth@1.1.2: {}
 
   source-map-js@1.2.0: {}
 
@@ -3129,6 +3275,10 @@ snapshots:
     dependencies:
       js-tokens: 9.0.0
 
+  supports-color@7.2.0:
+    dependencies:
+      has-flag: 4.0.0
+
   supports-preserve-symlinks-flag@1.0.0: {}
 
   tinybench@2.8.0: {}
@@ -3151,6 +3301,8 @@ snapshots:
 
   ufo@1.5.3: {}
 
+  ufo@1.6.1: {}
+
   undici-types@5.26.5: {}
 
   undici@5.28.4:
@@ -3159,12 +3311,12 @@ snapshots:
 
   unenv-nightly@1.10.0-1717606461.a117952:
     dependencies:
-      consola: 3.2.3
+      consola: 3.4.2
       defu: 6.1.4
       mime: 3.0.0
-      node-fetch-native: 1.6.4
+      node-fetch-native: 1.6.7
       pathe: 1.1.2
-      ufo: 1.5.3
+      ufo: 1.6.1
 
   uuid@10.0.0: {}
 
@@ -3301,4 +3453,10 @@ snapshots:
     dependencies:
       zod: 3.23.8
 
+  zod-to-json-schema@3.25.0(zod@3.25.76):
+    dependencies:
+      zod: 3.25.76
+
   zod@3.23.8: {}
+
+  zod@3.25.76: {}
